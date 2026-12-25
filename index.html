@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>뿌이의 스톤에이지 · 공략 가이드</title>
-<meta name="description" content="레벨별 성장·퀘스트·사냥터·펫 도감·펫 구하기·아이템 도감·탑승 공략">
+<meta name="description" content="레벨별 성장, 퀘스트, 사냥터, 펫 도감, 펫 구하기, 아이템 도감, 탑승 공략">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="뿌이의 스톤에이지">
 <meta property="og:title" content="뿌이의 스톤에이지">
-<meta property="og:description" content="뿌이의 스톤에이지 공략 가이드 — 레벨별 성장·퀘스트·사냥터·펫 도감·아이템·탑승">
+<meta property="og:description" content="뿌이의 스톤에이지 공략 가이드. 레벨별 성장, 퀘스트, 사냥터, 펫 도감, 아이템, 탑승">
 <meta property="og:url" content="https://aijunny0604-alt.github.io/bada-guide-7c6a4bfb5b73/">
 <meta property="og:image" content="https://aijunny0604-alt.github.io/bada-guide-7c6a4bfb5b73/img/og-poster1.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,62 +18,77 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="뿌이의 스톤에이지">
-<meta name="twitter:description" content="뿌이의 스톤에이지 공략 가이드 — 레벨별 성장·퀘스트·사냥터·펫 도감·아이템·탑승">
+<meta name="twitter:description" content="뿌이의 스톤에이지 공략 가이드. 레벨별 성장, 퀘스트, 사냥터, 펫 도감, 아이템, 탑승">
 <meta name="twitter:image" content="https://aijunny0604-alt.github.io/bada-guide-7c6a4bfb5b73/img/og-poster1.jpg">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#2a241f">
-<link rel="preload" as="image" type="image/webp" href="assets/brand/logo-h156.webp?v=45fd819c" imagesrcset="assets/brand/logo-h52.webp 158w, assets/brand/logo-h78.webp 236w, assets/brand/logo-h104.webp 315w, assets/brand/logo-h156.webp 473w" imagesizes="(max-width:600px) 158px, 236px">
-<link rel="stylesheet" href="assets/style.css?v=ad430a94">
-<link rel="stylesheet" href="assets/status.css?v=f0e80a25">
+<meta name="theme-color" content="#23261f">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/pretendard-puii.woff2?v=05ba6037" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=66d582b8">
+<link rel="stylesheet" href="assets/status.css?v=470d8a81">
 <script>try{var t=localStorage.getItem('sa-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
+<a class="skip" href="#app">본문으로 바로 가기</a>
 <header class="top">
-  <button class="icon-btn menu-btn" id="menuBtn" aria-label="메뉴">☰</button>
-  <a class="brand" href="#/" aria-label="뿌이의 스톤에이지 공략 홈"><picture><source type="image/webp" srcset="assets/brand/logo-h52.webp 158w, assets/brand/logo-h78.webp 236w, assets/brand/logo-h104.webp 315w, assets/brand/logo-h156.webp 473w" sizes="(max-width:600px) 158px, 236px"><img src="assets/brand/logo-h78.png?v=dd7b45b9" srcset="assets/brand/logo-h52.png 158w, assets/brand/logo-h78.png 236w, assets/brand/logo-h104.png 315w, assets/brand/logo-h156.png 473w" sizes="(max-width:600px) 158px, 236px" width="236" height="78" alt="뿌이의 스톤에이지"></picture><span class="brand-sub">공략</span></a>
+  <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false" aria-controls="side"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a class="brand" href="#/" aria-label="뿌이의 스톤에이지 공략 홈"><picture><source type="image/webp" srcset="assets/brand/logo-h52.webp 158w, assets/brand/logo-h78.webp 236w, assets/brand/logo-h104.webp 315w, assets/brand/logo-h156.webp 473w" sizes="146px"><img src="assets/brand/logo-h78.png?v=dd7b45b9" width="146" height="48" alt="뿌이의 스톤에이지"></picture></a>
   <div class="gsearch" id="gs">
-    <button class="icon-btn gs-icon" id="searchBtn" aria-label="검색" title="검색 (Ctrl K)">⌕</button>
-    <input id="searchIn" type="search" placeholder="펫·아이템·사냥터·퀘스트 검색 (예: 흑마, 25011)" autocomplete="off" aria-label="검색" aria-controls="searchRes">
-    <kbd class="gs-kbd">Ctrl K</kbd>
-    <div id="searchRes" class="search-res gs-drop" role="listbox" hidden></div>
+    <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11M13.2 13.2L17 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="searchIn" type="search" placeholder="펫, 아이템, 사냥터, 퀘스트 찾기" autocomplete="off" aria-label="찾기" aria-controls="searchRes">
+    <kbd>Ctrl K</kbd>
+    <div id="searchRes" class="search-res" role="listbox" hidden></div>
   </div>
-  <span class="ver" id="ver"></span>
-  <button class="icon-btn" id="themeBtn" aria-label="밝게/어둡게">◐</button>
+  <div class="top-r">
+    <a class="ver" id="ver" href="#/updates"></a>
+    <button type="button" class="icon-btn s-btn" id="searchBtn" aria-label="찾기"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11M13.2 13.2L17 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <button type="button" class="icon-btn" id="themeBtn" aria-label="밝게 보기와 어둡게 보기 바꾸기" title="밝게, 어둡게"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3a7 7 0 100 14z" fill="currentColor"/><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </div>
 </header>
-<nav class="side" id="side">
-  <a href="#/" data-r="home">홈</a>
-  <a href="#/start" data-r="start">시작하기·구조</a>
-  <a href="#/course" data-r="course">코스 공략</a>
-  <a href="#/levels" data-r="levels">레벨별 성장 가이드</a>
-  <a href="#/hunts" data-r="hunts">사냥터·던전</a>
-  <a href="#/quests" data-r="quests">퀘스트·NPC</a>
-  <a href="#/pets" data-r="pets">펫 도감</a>
-  <a href="#/petget" data-r="petget">펫 구하기</a>
-  <a href="#/items" data-r="items">아이템 도감</a>
-  <a href="#/rides" data-r="rides">탑승</a>
-  <a href="#/updates" data-r="updates">업데이트 기록</a>
-  <a href="#/gallery" data-r="gallery">포스터 갤러리</a>
-  <div class="side-foot" id="sideFoot"></div>
+<div class="shade" id="shade"></div>
+<nav class="side" id="side" aria-label="메뉴">
+  <a href="#/" data-r="home"><i class="mi m11"></i>홈</a>
+  <h2>시작하기</h2>
+  <a href="#/start" data-r="start"><i class="mi m0"></i>처음 안내</a>
+  <a href="#/course" data-r="course"><i class="mi m1"></i>코스 공략</a>
+  <a href="#/levels" data-r="levels"><i class="mi m2"></i>레벨별 성장</a>
+  <h2>모험</h2>
+  <a href="#/hunts" data-r="hunts"><i class="mi m3"></i>사냥터와 던전</a>
+  <a href="#/quests" data-r="quests"><i class="mi m4"></i>퀘스트</a>
+  <h2>도감</h2>
+  <a href="#/pets" data-r="pets"><i class="mi m5"></i>펫</a>
+  <a href="#/petget" data-r="petget"><i class="mi m6"></i>펫 구하기</a>
+  <a href="#/items" data-r="items"><i class="mi m7"></i>아이템</a>
+  <a href="#/rides" data-r="rides"><i class="mi m8"></i>탑승</a>
+  <h2>소식</h2>
+  <a href="#/updates" data-r="updates"><i class="mi m9"></i>업데이트</a>
+  <a href="#/gallery" data-r="gallery"><i class="mi m10"></i>포스터</a>
+  <button type="button" class="adm-btn" id="admBtn" aria-pressed="false">관리자용 보기</button>
 </nav>
-<main id="app"><p class="muted pad">불러오는 중…</p></main>
-<div class="overlay" id="modal" hidden><div class="modal" id="modalBody"></div></div>
-<div class="toast" id="toast" hidden></div>
-<script src="data/meta.js?v=04758ccf"></script>
+<main id="app" tabindex="-1"><p class="note">불러오는 중</p></main>
+<nav class="bottom" aria-label="빠른 메뉴">
+  <a href="#/" data-r="home"><i class="mi m11"></i>홈</a>
+  <a href="#/hunts" data-r="hunts"><i class="mi m3"></i>사냥터</a>
+  <a href="#/quests" data-r="quests"><i class="mi m4"></i>퀘스트</a>
+  <a href="#/pets" data-r="pets"><i class="mi m5"></i>펫</a>
+  <button type="button" id="menuBtn2"><i class="mi m0"></i>전체</button>
+</nav>
+<div class="overlay" id="modal" hidden><div class="modal" id="modalBody" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="data/meta.js?v=a3fc5417"></script>
 <script src="data/atlas.js?v=10f41e0b"></script>
-<script src="data/guide.js?v=0fce14e9"></script>
+<script src="data/guide.js?v=3535ec4c"></script>
 <script src="data/hunts.js?v=7d3a7515"></script>
 <script src="data/quests.js?v=da6ed67c"></script>
 <script src="data/pets.js?v=1fe2520e"></script>
-<script src="data/rides.js?v=46f6e4cf"></script>
-<script src="data/items.js?v=588be749"></script>
-<script src="data/changelog.js?v=37a8c960"></script>
-<script src="data/scenes.js?v=0851f2c8"></script>
+<script type="text/plain" data-late src="data/rides.js?v=46f6e4cf"></script>
+<script type="text/plain" data-late src="data/items.js?v=588be749"></script>
+<script type="text/plain" data-late src="data/scenes.js?v=0851f2c8"></script>
 <script src="data/levels.js?v=d98e9482"></script>
 <script src="data/posters.js?v=d35a1e7b"></script>
-<script src="assets/app.js?v=465d7671"></script>
-<script src="assets/status.js?v=04c05caa"></script>
+<script src="assets/app.js?v=1e1ba2b8"></script>
+<script src="assets/status.js?v=b3101b60"></script>
 </body>
 </html>
